@@ -1,0 +1,80 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #601212;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.screen {
+  width: 100%;
+  max-width: 420px;
+  padding: 28px 22px 40px;
+}
+.hero-text {
+  color: #ffffff;
+  font-size: 25px;
+}
+.subtitle {
+  vertical-align: bottom;
+  color: #ffffff;
+  font-size: 16px;
+  margin-bottom: 32px;
+}
+.input-wrapper input {
+  width: 90%;
+  padding: 10px 20px;
+  font-size: 15px;
+  border-radius: 90px;
+  font-family: Inter;
+  border: 1.5px solid #601212;
+  outline: none;
+}
+.input-wrapper i.left {
+  position: absolute;
+  left: 25px;
+  top: 60%;
+  transform: translateY(-2158%);
+  color: #9d4242;
+  font-size: 18px;
+}
+input-wrapper i.right {
+  position: absolute;
+  left: 30px;
+  top: 60%;
+  transform: translateY(-2160%);
+  color: #9d4242;
+  font-size: 18px;
+}
+
+body {
+  background-image: url("../images/welcome.jpg");
+  background-repeat: no-repeat;
+  background-size: 400px;
+}
+div.bg {
+  background-image: rgba(0, 0, 0, 0.3);
+}
+.container {
+  display: inline-grid;
+  grid-template-columns: auto;
+  padding: 10px;
+  gap: 20px;
+}
+.container div {
+  background-color: #dac8c8;
+  padding: 10px;
+  border: 1px;
+  font-size: 20px;
+  text-align: center;
+}
+
+.icon {
+  width: 50%;
+  height: 20%;
+}
